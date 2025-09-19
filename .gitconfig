@@ -1,0 +1,16 @@
+[user]
+    name = Jefferson Carneiro
+    email = slackjeff@slackjeff.com.br
+
+[core]
+    editor = nano
+
+[push]
+    default = simple
+
+[log]
+    abbrevCommit = true
+    date = iso8601
+
+[color]
+    ui = auto
